@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate Your Age !</title>
+    <meta name="description" content="A precision age calculator offering real-time insights into your lifespan.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-mesh">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header class="header">
+            <h1 class="logo">Calculate Your Age<span class="dot">!</span></h1>
+            <p class="subtitle">Discover Your Exact Age instantly</p>
+        </header>
+
+        <section class="calculator-glass">
+            <form id="age-form" class="input-section">
+                <div class="input-group">
+                    <label for="day">DAY</label>
+                    <input type="number" id="day" placeholder="DD" min="1" max="31" required>
+                    <span class="error-msg" id="error-day"></span>
+                </div>
+                <div class="input-group">
+                    <label for="month">MONTH</label>
+                    <input type="number" id="month" placeholder="MM" min="1" max="12" required>
+                    <span class="error-msg" id="error-month"></span>
+                </div>
+                <div class="input-group">
+                    <label for="year">YEAR</label>
+                    <input type="number" id="year" placeholder="YYYY" max="2100" required>
+                    <span class="error-msg" id="error-year"></span>
+                </div>
+
+                <div class="divider">
+                    <div class="line"></div>
+                    <button type="submit" class="calc-btn" aria-label="Calculate Age">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <polyline points="19 12 12 19 5 12"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </form>
+
+            <div class="result-section">
+                <div class="result-row">
+                    <span class="number" id="res-years">--</span>
+                    <span class="label">years</span>
+                </div>
+                <div class="result-row">
+                    <span class="number" id="res-months">--</span>
+                    <span class="label">months</span>
+                </div>
+                <div class="result-row">
+                    <span class="number" id="res-days">--</span>
+                    <span class="label">days</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
